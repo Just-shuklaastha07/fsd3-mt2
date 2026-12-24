@@ -1,3 +1,8 @@
+https://campus-event-frontend-t82a.onrender.com/
+
+https://campus-event-backend-1pth.onrender.com
+
+
 # Campus Event Registration System
 
 A beginner-friendly MERN application for managing campus events and student registrations.
